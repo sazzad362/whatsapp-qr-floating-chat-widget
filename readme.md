@@ -2,6 +2,10 @@
 
 A lightweight, responsive, zero-dependency floating WhatsApp support widget with a dynamically generated QR code, direct WhatsApp app/web launch buttons, and crisp Bengali typography. Styled with the official WhatsApp brand green (`#25D366`).
 
+## Live Preview
+
+**[Live Demo](https://sazzad362.github.io/whatsapp-qr-floating-chat-widget/)**
+
 ## Features
 
 - **Zero Dependencies:** Pure HTML, CSS, and vanilla JavaScript in a single file.
